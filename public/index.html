@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Усманова Fit — тестовое воспроизведение лендинга</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/tabler-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+</head>
+<body>
+
+<!-- ============ ЭКРАН 1: HERO ============ -->
+<section class="hero">
+  <div class="hero__content">
+    <h1 class="hero__title">Приведите тело в форму с чемпионкой Катей Усмановой</h1>
+    <p class="hero__subtitle">без диет, голода и запретов с пользой для здоровья</p>
+    <p class="hero__desc">Похудеть, подтянуть попу и живот, набрать форму в зале, восстановиться после родов — тренировки и питание под вашу цель</p>
+    <button class="btn btn--primary" id="cta-main">Выбрать программу</button>
+    <p class="hero__vpn-note">Для корректной работы сайта отключите VPN</p>
+  </div>
+  <div class="hero__photo">
+    <img src="https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/8d7e3aa384b597937b9504925ead6325.png/s/s1200x/a/934144/sc/68" alt="Катя Усманова" class="hero__photo-img" onerror="this.closest('.hero__photo').style.display='none'">
+  </div>
+</section>
+
+<!-- ============ ЭКРАН 2: ДОВЕРИЕ / ДОСТИЖЕНИЯ ============ -->
+<section class="trust">
+  <h2 class="trust__title">Доверьте своё тело чемпионке фитнес-бикини и тренеру Кате Усмановой</h2>
+  <p class="trust__lead">С 2015 года создаёт топовые тренировки для идеальных ягодиц, плоского живота и стройности без жёстких диет. Уже более 580 000+ участниц тренируются с Катей, ведь она:</p>
+
+  <div class="trust__card">
+    <ul class="trust__list">
+      <li><span class="trust__icon">💪</span>Вице-чемпионка мира и чемпионка России по фитнес-бикини</li>
+      <li><span class="trust__icon">💪</span>Профессиональный фитнес-тренер с опытом более 15 лет</li>
+      <li><span class="trust__icon">💪</span>Мама 2-х детей. Всего за 100 дней после первых родов похудела на 20 кг и вернулась в прежнюю форму</li>
+      <li><span class="trust__icon">💪</span>Автор первых в России масштабных марафонов стройности</li>
+      <li><span class="trust__icon">💪</span>Чемпионка России и мира по жиму лёжа</li>
+    </ul>
+
+    <div class="trust__photos">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/220/h/c79ef9787c5e268d93a54f1e02e46ec3.png" alt="Катя Усманова" class="trust__photo" onerror="this.style.display='none'">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/284/h/1383cc163d1d98ed9a0bc68d4a2ffc03.png" alt="Катя Усманова" class="trust__photo" onerror="this.style.display='none'">
+    </div>
+  </div>
+
+  <div class="trust__counter">
+    <span class="trust__counter-dot"></span>
+    <span>Тренируются прямо сейчас: <strong id="live-counter">3 696</strong></span>
+  </div>
+</section>
+
+<!-- ============ БАННЕР: КАТЕ ДОВЕРЯЮТ МИЛЛИОНЫ ============ -->
+<section class="banner">
+  <h2 class="banner__title">Кате доверяют миллионы. Её методы работают — и об этом говорят все</h2>
+  <p class="banner__lead">580 000+ учениц. Подкасты. Статьи в СМИ. Коллаборации со звёздами.</p>
+  <button class="btn btn--primary" id="cta-banner">Вернуть форму</button>
+</section>
+
+<!-- ============ ЭКРАН 3: КАТАЛОГ ПРОГРАММ ============ -->
+<section class="catalog">
+  <h2 class="catalog__title">Тренировки дома</h2>
+  <div class="catalog__grid">
+
+    <article class="card card--flagship">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/129/h/9993958238de93cfb42027db3748b8fe.png" alt="Метод Усмановой" class="card__img">
+      <div class="card__body">
+        <span class="card__tag card__tag--flagship">Флагман</span>
+        <h3 class="card__title">Метод Усмановой</h3>
+        <p class="card__desc"><strong>Освоите технику и втянетесь в регулярные тренировки</strong> — без травм и через силу. Первая программа, с которой начинают все ученицы Кати.</p>
+        <a href="#" class="btn btn--primary card__btn">Подробнее</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/243/h/b425fe3374dfff385aa5305db7156a5f.png" alt="Стройности" class="card__img">
+      <div class="card__body">
+        <span class="card__tag">Марафон</span>
+        <h3 class="card__title">Стройности</h3>
+        <p class="card__desc"><strong>Первый видимый результат за 21 день</strong> — уходит первый жир, появляется тонус и лёгкость. Для тех, кто стартует с нуля.</p>
+        <a href="#" class="btn btn--primary card__btn">Подробнее</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/265/h/d8acf94578d7aa9c71f7b487c818a4b4.png" alt="Упругая попа 1.0" class="card__img">
+      <div class="card__body">
+        <span class="card__tag">Марафон</span>
+        <h3 class="card__title">Упругая попа 1.0</h3>
+        <p class="card__desc"><strong>Первый объём и подтянутость ягодиц</strong> — с собственным весом. Для тех, кто впервые целенаправленно работает над попой.</p>
+        <a href="#" class="btn btn--primary card__btn">Подробнее</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/115/h/24010713a536c083b2ec7afd7c1d1a14.png" alt="Упругая попа 2.0" class="card__img">
+      <div class="card__body">
+        <span class="card__tag">Марафон</span>
+        <h3 class="card__title">Упругая попа 2.0</h3>
+        <p class="card__desc"><strong>Плотные, упругие ягодицы</strong> — следующий уровень после 1.0. С резинкой и утяжелителями, для подготовленных.</p>
+        <a href="#" class="btn btn--primary card__btn">Подробнее</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/284/h/9c599cbd2f0e39fa1bd12c09072e4db2.png" alt="Плоский живот" class="card__img">
+      <div class="card__body">
+        <span class="card__tag">Марафон</span>
+        <h3 class="card__title">Плоский живот</h3>
+        <p class="card__desc"><strong>Убрать вываливающийся живот,</strong> который не уходит даже после похудения. Тренировки на глубокие мышцы пресса.</p>
+        <a href="#" class="btn btn--primary card__btn">Подробнее</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/351/h/4bbdff61ee6ece8379588a12d384bcf1.png" alt="Жиросжигающий" class="card__img">
+      <div class="card__body">
+        <span class="card__tag">Курс</span>
+        <h3 class="card__title">Жиросжигающий</h3>
+        <p class="card__desc"><strong>Сжечь жир и проявить рельеф — за 6 недель.</strong> Для тех, кто уже тренировался: с гантелями, по схеме интервальных нагрузок.</p>
+        <a href="#" class="btn btn--primary card__btn">Подробнее</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ ЭКРАН 3: ФОРМА ПОДБОРА ПРОГРАММЫ ============ -->
+<section class="signup">
+  <div class="signup__card">
+    <h2 class="signup__title">Подберём программу под вашу цель</h2>
+    <p class="signup__desc">Оставьте контакты — пришлём бесплатную консультацию и план старта</p>
+
+    <form class="signup__form" id="signup-form">
+      <div class="signup__field">
+        <label for="signup-name">Имя</label>
+        <input type="text" id="signup-name" name="name" placeholder="Как вас зовут" required>
+      </div>
+      <div class="signup__field">
+        <label for="signup-phone">Телефон</label>
+        <input type="tel" id="signup-phone" name="phone" placeholder="+7 999 123-45-67" required>
+      </div>
+      <div class="signup__field">
+        <label for="signup-goal">Цель</label>
+        <select id="signup-goal" name="goal" required>
+          <option value="" disabled selected>Выберите цель</option>
+          <option value="lose-weight">Похудеть</option>
+          <option value="tone-up">Подтянуть тело</option>
+          <option value="postpartum">Восстановиться после родов</option>
+          <option value="gym">Тренировки в зале</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn--primary signup__submit">Получить план</button>
+    </form>
+
+    <p class="signup__success" id="signup-success">Спасибо! Заявка отправлена — свяжемся с вами в течение дня.</p>
+  </div>
+</section>
+
+<!-- ============ ЭКРАН: ГАРАНТИИ ============ -->
+<section class="guarantees">
+  <h2 class="guarantees__title">Программы Кати Усмановой — это всегда гарантия</h2>
+  <div class="guarantees__grid">
+    <div class="guarantee">
+      <i class="ti ti-tag" aria-hidden="true"></i>
+      <h3>Гарантия лучшей цены</h3>
+      <p>Самая лояльная цена на рынке фитнеса для комплекта тренировок с таким глубоким содержанием программ.</p>
+    </div>
+    <div class="guarantee">
+      <i class="ti ti-certificate" aria-hidden="true"></i>
+      <h3>Гарантия уникальности программ</h3>
+      <p>Все программы тренировок разработаны лично Катей Усмановой и проверены на её опыте.</p>
+    </div>
+    <div class="guarantee">
+      <i class="ti ti-target-arrow" aria-hidden="true"></i>
+      <h3>Гарантия результата</h3>
+      <p>Задания и рекомендации помогают закреплять результат и мотивируют двигаться дальше.</p>
+    </div>
+    <div class="guarantee">
+      <i class="ti ti-calendar-check" aria-hidden="true"></i>
+      <h3>Гарантия соблюдения сроков</h3>
+      <p>Все программы будут открыты в указанный срок с согласованным доступом.</p>
+    </div>
+    <div class="guarantee">
+      <i class="ti ti-shield-check" aria-hidden="true"></i>
+      <h3>Гарантия юридической чистоты</h3>
+      <p>Оплата проходит через кассу, вы получите чек на свой e-mail.</p>
+    </div>
+    <div class="guarantee">
+      <i class="ti ti-file-text" aria-hidden="true"></i>
+      <h3>Гарантия полной информации</h3>
+      <p>Мы предоставим все материалы для быстрого достижения результата.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЭКРАН 4: FAQ ============ -->
+<section class="faq">
+  <h2 class="faq__title">Отвечаем на вопросы</h2>
+  <div class="faq__list" id="faq-list">
+
+    <div class="faq__item">
+      <button class="faq__question">
+        <span>Подойдёт ли мне программа, если я никогда не тренировалась?</span>
+        <span class="faq__icon">+</span>
+      </button>
+      <div class="faq__answer">
+        <p>Да. На витрине есть программы для старта с нуля — например, Метод Усмановой и Марафон стройности. Катя показывает и объясняет каждое движение, вы просто повторяете.</p>
+      </div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__question">
+        <span>Сколько времени в день нужно на тренировки?</span>
+        <span class="faq__icon">+</span>
+      </button>
+      <div class="faq__answer">
+        <p>От 20 до 45 минут. Заниматься можно в любое удобное время — расписания нет, уроки открыты, включаете когда вам удобно днём или вечером.</p>
+      </div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__question">
+        <span>Можно ли тренироваться дома? Нужно ли оборудование?</span>
+        <span class="faq__icon">+</span>
+      </button>
+      <div class="faq__answer">
+        <p>Да, все программы рассчитаны на занятия дома. Для большинства достаточно коврика и собственного веса. Для некоторых программ пригодится минимальный инвентарь — фитнес-резинка или гантели.</p>
+      </div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__question">
+        <span>Я живу не в России. Смогу заниматься?</span>
+        <span class="faq__icon">+</span>
+      </button>
+      <div class="faq__answer">
+        <p>Да. Тренировки доступны в любой точке мира — нужен только смартфон, планшет или компьютер с интернетом.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
